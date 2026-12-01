@@ -20,6 +20,11 @@ In the JSON files, `diff` is Caminito minus the other configuration, `lo` and `h
 confidence interval, `p` is the Wilcoxon signed-rank p-value and `p_holm` its Holm adjustment within the dataset
 and metric.
 
+## Per-image results
+
+`per_image/` holds, as zip files, the value of every metric on every test image and the configuration of each of
+the 118 runs. `per_image/README.md` describes them and shows how to rebuild the files of this folder from them.
+
 ## Columns of `agregado.csv`
 
 | Column | Meaning |
