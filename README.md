@@ -19,9 +19,11 @@ to fine. Drawing another sample reruns only the heads.
 | `flowseg.py` | The library, version 2.5.1, in one file: data preparation, models (Caminito and its controls, standard flow matching, Flow-SSN, SSN, Probabilistic U-Net, deterministic U-Net), training, evaluation, cost measurement, statistics and figures. |
 | `notebooks/` | The Google Colab notebooks of the final versions of the library (2.5 and 2.5.1). |
 | `results/` | The analysis outputs behind the tables of the paper: aggregated metrics, paired tests, mechanism controls, clustered and seed-level statistics, and the IMA++ sensitivity analysis. |
+| `results/per_image/` | The value of every metric on every test image, and the configuration, for each of the 118 training runs (zip files, 26 MB). |
 | `tests/` | Unit tests and an end-to-end test on synthetic data. They run on a CPU and need no downloads. |
 
-The per-image metrics and the full configuration of every run will be added under `results/`.
+Every table of our results, confidence interval and test in the paper can be rebuilt from `results/per_image/`
+in under a minute on a CPU, without training anything; `results/per_image/README.md` shows how.
 
 ## Main result
 
