@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript given in preferred-citation."
+title: "Caminito: flow matching inside the U-Net decoder (flowseg library)"
+type: software
+version: "2.5.1"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/betda/caminito"
+authors:
+  - family-names: "Chávez Espino"
+    given-names: "Daniela Alejandra"
+    orcid: "https://orcid.org/0009-0001-5809-4252"
+    affiliation: "Universidad Autónoma de Ciudad Juárez"
+  - family-names: "Gordillo-Castillo"
+    given-names: "Nelly"
+    orcid: "https://orcid.org/0000-0003-2931-7637"
+    affiliation: "Universidad Autónoma de Ciudad Juárez"
+  - family-names: "Mederos"
+    given-names: "Boris"
+    orcid: "https://orcid.org/0000-0002-0131-7566"
+    affiliation: "Universidad Autónoma de Ciudad Juárez"
+  - family-names: "Davis Ortiz"
+    given-names: "Alberto"
+    orcid: "https://orcid.org/0000-0001-6840-5563"
+    affiliation: "Universidad Autónoma de Ciudad Juárez"
+preferred-citation:
+  type: unpublished
+  title: "Caminito: fast stochastic segmentation of ambiguous medical images with flow matching inside the U-Net decoder"
+  year: 2026
+  notes: "Manuscript. This entry will be replaced by the journal reference when the article is published."
+  authors:
+    - family-names: "Chávez Espino"
+      given-names: "Daniela Alejandra"
+    - family-names: "Gordillo-Castillo"
+      given-names: "Nelly"
+    - family-names: "Mederos"
+      given-names: "Boris"
+    - family-names: "Davis Ortiz"
+      given-names: "Alberto"

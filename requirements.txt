@@ -1,0 +1,14 @@
+# flowseg.py needs only NumPy and PyTorch to train and sample.
+numpy
+torch
+# Statistics (Wilcoxon test, Hungarian matching) and figures in the analysis:
+scipy
+matplotlib
+# Data preparation (image files, REFUGE-MultiRater from Hugging Face, LIDC-IDRI slices from Google Drive):
+pillow
+huggingface_hub
+gdown
+#
+# No versions are pinned: the training runs of the paper were made on Google Colab over several weeks and the
+# PyTorch version of each run was not recorded. The CPU tests in tests/ passed with Python 3.13, torch 2.15.0,
+# numpy 2.5.3 and scipy 1.18.1.
