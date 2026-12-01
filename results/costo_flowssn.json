@@ -1,0 +1,104 @@
+{
+ "ok": true,
+ "repo": "https://github.com/biomedia-mira/flow-ssn",
+ "commit": "2ee24febf65cc48c74c1a439ed197c7b92ea721c",
+ "config": {
+  "flow": {
+   "input_shape": [
+    2,
+    128,
+    128
+   ],
+   "model_channels": 16,
+   "out_channels": 2,
+   "num_res_blocks": 1,
+   "attention_resolutions": [
+    0
+   ],
+   "dropout": 0.1,
+   "channel_mult": [
+    1,
+    1,
+    1
+   ],
+   "num_heads": 1,
+   "num_head_channels": 16
+  },
+  "base": {
+   "input_shape": [
+    1,
+    128,
+    128
+   ],
+   "model_channels": 32,
+   "out_channels": 4,
+   "num_res_blocks": 1,
+   "attention_resolutions": [
+    0
+   ],
+   "dropout": 0.1,
+   "channel_mult": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "num_heads": 1,
+   "num_head_channels": 64
+  }
+ },
+ "config_source": "scripts/run_continuous_lidc.sh",
+ "params_base": 14290660,
+ "params_flow": 150850,
+ "macs_base": 12279349248.0,
+ "macs_step": 766014464.0,
+ "flops_base": 24558698496.0,
+ "flops_step": 1532028928.0,
+ "table6": [
+  {
+   "T": 50,
+   "macs": 50580072448.0,
+   "flops": 101160144896.0,
+   "published": 51000000000.0,
+   "ratio_macs": 1.0083022331063625,
+   "ratio_flops": 0.5041511165531812
+  },
+  {
+   "T": 250,
+   "macs": 203782965248.0,
+   "flops": 407565930496.0,
+   "published": 207000000000.0,
+   "ratio_macs": 1.0157865734659663,
+   "ratio_flops": 0.5078932867329832
+  }
+ ],
+ "verdict": "macs",
+ "ours_check": {
+  "T": 50,
+  "hook_first": 43767781376,
+  "hook_extra": 38301030400,
+  "torch_first": 43767781376.0,
+  "torch_extra": 38301030400.0
+ },
+ "ours_runs": {
+  "dataset": "lidc",
+  "T": 50,
+  "macs_first": 43767781376.0,
+  "macs_extra": 38301030400.0,
+  "step": 766020608.0,
+  "gmacs100_flowssn": 3835.569790976,
+  "cam_config": "cam_dec_k8",
+  "gmacs100_cam": 402.9743104
+ },
+ "lidc_split": {
+  "test_sizes": [
+   0.2,
+   0.2
+  ],
+  "seeded": false,
+  "by_series": true,
+  "train": 0.64,
+  "val": 0.16000000000000003,
+  "test": 0.2
+ }
+}
