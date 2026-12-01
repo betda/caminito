@@ -78,8 +78,9 @@ Two things to know:
 - By default the notebook stops unless the GPU is an NVIDIA RTX PRO 6000 (the "G4" runtime in Colab), because the
   latencies of the paper were measured on that model. Set `GPU_REQUERIDA = ""` in the configuration cell to accept
   any GPU.
-- The notebooks were written step by step. Version 2.5 runs what earlier versions had not run, so on an empty
-  folder it does not train every baseline. To train everything from scratch, use the Python recipe below.
+- The notebook continues from results already stored in the Drive folder and runs only what is missing there,
+  so on an empty folder it does not train every baseline. To train everything from scratch, use the Python
+  recipe below.
 
 `notebooks/flowseg_ima_sensibilidad_v2_5_1.ipynb` needs no GPU: it repeats the IMA++ comparisons without the
 test images that share a patient or a lesion with training or validation images.
@@ -115,8 +116,7 @@ The training runs of the paper were made with versions 2.0 to 2.5 of the library
 analysis code of versions 2.5 and 2.5.1. We compared the code of all versions and found no change, for the
 configurations already trained, in data preparation, augmentation, models, loss, optimiser step, sampler or
 per-image metrics. That comparison is static: it does not cover the versions of PyTorch and CUDA, which we did
-not record for every run. Only the final versions are included in this repository; the earlier ones are
-available from the authors on request.
+not record for every run.
 
 ## Names used in the code and in the result files
 
